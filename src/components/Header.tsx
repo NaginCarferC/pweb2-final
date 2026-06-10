@@ -1,11 +1,13 @@
 import React from 'react';
 import { Search, ShoppingCart, Menu, User } from 'lucide-react';
 import { Button } from './ui/Button';
+import { Container } from './ui/Container';
+import { IconButton } from './ui/IconButton';
 
 export const Header: React.FC = () => {
   return (
     <header className="bg-white shadow-sm">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Container>
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center">
             <Menu className="h-6 w-6 mr-4 cursor-pointer md:hidden" />
@@ -27,11 +29,11 @@ export const Header: React.FC = () => {
             <Button variant="outline" size="sm" className="hidden md:flex">
               Teach on Learnia
             </Button>
-            <ShoppingCart className="h-6 w-6 text-gray-600 cursor-pointer" />
-            <User className="h-6 w-6 text-gray-600 cursor-pointer" />
+            <IconButton icon={ShoppingCart} />
+            <IconButton icon={User} />
           </div>
         </div>
-      </div>
+      </Container>
     </header>
   );
 };
