@@ -2,6 +2,7 @@ import React from 'react';
 import { Star } from 'lucide-react';
 import { Course } from '../types/course';
 import { Button } from './ui/Button';
+import { Badge } from './ui/Badge';
 
 interface CourseCardProps {
   course: Course;
@@ -29,8 +30,8 @@ export const CourseCard: React.FC<CourseCardProps> = ({ course }) => {
           </Button>
         </div>
         <div className="flex items-center gap-2 mt-3">
-          <span className="text-xs px-2 py-1 bg-gray-100 rounded-full">{course.level}</span>
-          <span className="text-xs px-2 py-1 bg-gray-100 rounded-full">{course.duration}</span>
+          <Badge>{course.level}</Badge>
+          <Badge>{course.duration}</Badge>
         </div>
       </div>
     </div>

@@ -1,20 +1,11 @@
 import React from 'react';
-
-const categories = [
-  'Development',
-  'Business',
-  'Design',
-  'Marketing',
-  'IT & Software',
-  'Personal Development',
-  'Photography',
-  'Music'
-];
+import { Container } from './ui/Container';
+import { categories } from '../data/categories';
 
 export const CategoryNav: React.FC = () => {
   return (
     <nav className="bg-white border-b">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Container>
         <ul className="flex items-center space-x-8 h-12 overflow-x-auto">
           {categories.map((category) => (
             <li
@@ -25,7 +16,7 @@ export const CategoryNav: React.FC = () => {
             </li>
           ))}
         </ul>
-      </div>
+      </Container>
     </nav>
   );
 };
